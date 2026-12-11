@@ -26,7 +26,16 @@
       "Data Management",
       "Health & Wellness",
       "Operations Management"
-    ]
+    ],
+    "trustCenter": {
+      "repositoryType": [
+        "Trust Center"
+      ],
+      "url": "https://github.com/Glassbeam-Fedramp/trustcenterpublic/blob/main/README.md",
+      "repositoryDescription": "Glassbeam Federal Public Trust Center. Publishes this Certification Package Overview for Glassbeam Clinsights. Non-public FedRAMP package materials are held in a separate private Glassbeam Federal Trust Center repository.",
+      "authenticationRequired": false,
+      "accessRequestInstructions": "The public trust center needs no sign-in. To request access to the private Glassbeam Federal Trust Center, open a \"Private FedRAMP Trust Center access request\" issue at https://github.com/Glassbeam-Fedramp/trustcenterpublic/issues/new/choose. Requests are accepted only from glassbeam.com, sunstonesecure.com, .gov and .mil email addresses."
+    }
   },
   "contactInformation": [
     {
